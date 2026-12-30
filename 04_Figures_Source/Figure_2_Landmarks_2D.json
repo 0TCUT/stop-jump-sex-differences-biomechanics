@@ -1,0 +1,430 @@
+{
+  "resolution": [
+    3450,
+    2400
+  ],
+  "camera": {
+    "azimuth_deg": -64.0,
+    "elevation_deg": 16.5,
+    "target": [
+      -0.36,
+      0.05,
+      1.44
+    ],
+    "ortho_scale": 9.25
+  },
+  "landmarks_2d": {
+    "origin_O": [
+      0.51839,
+      0.26682
+    ],
+    "axis_plus_x": [
+      0.55425,
+      0.25968
+    ],
+    "axis_minus_x": [
+      0.49213,
+      0.27205
+    ],
+    "axis_plus_y": [
+      0.53735,
+      0.28268
+    ],
+    "axis_minus_y": [
+      0.50653,
+      0.25689
+    ],
+    "axis_plus_z": [
+      0.51839,
+      0.32776
+    ],
+    "axis_minus_z_tip": [
+      0.51839,
+      0.22584
+    ],
+    "start_line_near": [
+      0.34202,
+      0.29293
+    ],
+    "start_line_far": [
+      0.40505,
+      0.34569
+    ],
+    "approach_bar_mid": [
+      0.41196,
+      0.26363
+    ],
+    "approach_arrow_mid": [
+      0.44781,
+      0.30462
+    ],
+    "force_plate_center": [
+      0.57634,
+      0.26852
+    ],
+    "force_plate_front_edge": [
+      0.57864,
+      0.25333
+    ],
+    "phase1_head": [
+      0.36425,
+      0.58791
+    ],
+    "phase2_head": [
+      0.47793,
+      0.55037
+    ],
+    "phase3_head": [
+      0.59841,
+      0.48962
+    ],
+    "phase4_head": [
+      0.63485,
+      0.60827
+    ],
+    "phase4_shoulder": [
+      0.63347,
+      0.55048
+    ],
+    "node1_start": [
+      0.34842,
+      0.45866
+    ],
+    "node2_approach": [
+      0.4417,
+      0.43264
+    ],
+    "node3_landing": [
+      0.55198,
+      0.38162
+    ],
+    "node4_apex": [
+      0.62243,
+      0.47711
+    ],
+    "traj_pelvis_mid": [
+      0.4038,
+      0.44316
+    ],
+    "traj_foot_mid": [
+      0.40445,
+      0.33235
+    ],
+    "jump_bar_mid": [
+      0.65741,
+      0.43364
+    ],
+    "jump_bar_top": [
+      0.65741,
+      0.46567
+    ],
+    "jump_bar_bot": [
+      0.65741,
+      0.4016
+    ],
+    "truss_top_mid": [
+      0.57253,
+      0.81451
+    ],
+    "cam_01": [
+      0.24076,
+      0.67111
+    ],
+    "cam_02": [
+      0.35056,
+      0.65819
+    ],
+    "cam_03": [
+      0.45939,
+      0.63651
+    ],
+    "cam_04": [
+      0.67316,
+      0.58501
+    ],
+    "cam_05": [
+      0.72681,
+      0.60277
+    ],
+    "cam_06": [
+      0.76472,
+      0.63153
+    ],
+    "cam_07": [
+      0.80263,
+      0.66625
+    ],
+    "cam_08": [
+      0.74257,
+      0.7136
+    ],
+    "cam_09": [
+      0.57253,
+      0.7564
+    ],
+    "cam_10": [
+      0.41707,
+      0.78437
+    ],
+    "cam_11": [
+      0.29075,
+      0.78343
+    ],
+    "cam_12": [
+      0.259,
+      0.76132
+    ],
+    "cam_13": [
+      0.22772,
+      0.73812
+    ],
+    "Phase3_Landing_RKnee": [
+      0.58699,
+      0.3394
+    ],
+    "Phase3_Landing_LKnee": [
+      0.60594,
+      0.35526
+    ],
+    "Phase3_Landing_RAnk": [
+      0.5671,
+      0.29226
+    ],
+    "Phase3_Landing_LAnk": [
+      0.5889,
+      0.30902
+    ],
+    "Phase3_Landing_RThighUp": [
+      0.56333,
+      0.36901
+    ],
+    "Phase3_Landing_LThighUp": [
+      0.57747,
+      0.38085
+    ],
+    "Phase3_Landing_Mk_RKNE": [
+      0.58424,
+      0.33709
+    ],
+    "Phase3_Landing_Mk_LKNE": [
+      0.60869,
+      0.35756
+    ],
+    "Phase3_Landing_Mk_RANK": [
+      0.56483,
+      0.29036
+    ],
+    "Phase3_Landing_Mk_LANK": [
+      0.59118,
+      0.31093
+    ],
+    "Phase3_Landing_Mk_RTOE": [
+      0.58803,
+      0.27304
+    ],
+    "Phase3_Landing_Mk_LTOE": [
+      0.6084,
+      0.28861
+    ],
+    "Phase3_Landing_RThighLo": [
+      0.57965,
+      0.34884
+    ],
+    "Phase3_Landing_LThighLo": [
+      0.59711,
+      0.36346
+    ],
+    "Phase3_Landing_RShank": [
+      0.57705,
+      0.31583
+    ],
+    "Phase3_Landing_LShank": [
+      0.59742,
+      0.33214
+    ],
+    "Phase3_Landing_RShoe_Upper": [
+      0.57503,
+      0.28303
+    ],
+    "Phase3_Landing_RShoe_Midsole": [
+      0.5746,
+      0.27875
+    ],
+    "Phase3_Landing_RShoe_Outsole": [
+      0.57445,
+      0.27707
+    ],
+    "Phase3_Landing_RShoe_Stripe_R": [
+      0.57427,
+      0.28376
+    ],
+    "Phase3_Landing_RShoe_Stripe_L": [
+      0.56986,
+      0.28007
+    ],
+    "Phase3_Landing_RShoe_Lace_1": [
+      0.57204,
+      0.28769
+    ],
+    "Phase3_Landing_RShoe_Lace_2": [
+      0.57384,
+      0.28506
+    ],
+    "Phase3_Landing_RShoe_Lace_3": [
+      0.57563,
+      0.28243
+    ],
+    "Phase3_Landing_RShoe_Lace_4": [
+      0.57743,
+      0.2798
+    ],
+    "Phase3_Landing_RShoe_SockCuff": [
+      0.56675,
+      0.29206
+    ],
+    "Phase3_Landing_LShoe_Upper": [
+      0.5965,
+      0.29951
+    ],
+    "Phase3_Landing_LShoe_Midsole": [
+      0.59606,
+      0.29523
+    ],
+    "Phase3_Landing_LShoe_Outsole": [
+      0.59592,
+      0.29355
+    ],
+    "Phase3_Landing_LShoe_Stripe_R": [
+      0.59607,
+      0.30052
+    ],
+    "Phase3_Landing_LShoe_Stripe_L": [
+      0.59166,
+      0.29683
+    ],
+    "Phase3_Landing_LShoe_Lace_1": [
+      0.59384,
+      0.30445
+    ],
+    "Phase3_Landing_LShoe_Lace_2": [
+      0.59564,
+      0.30182
+    ],
+    "Phase3_Landing_LShoe_Lace_3": [
+      0.59743,
+      0.29919
+    ],
+    "Phase3_Landing_LShoe_Lace_4": [
+      0.59923,
+      0.29656
+    ],
+    "Phase3_Landing_LShoe_SockCuff": [
+      0.58855,
+      0.30882
+    ],
+    "Phase3_Landing_RThigh_Shell": [
+      0.56677,
+      0.359
+    ],
+    "Phase3_Landing_Mk_RThigh_1": [
+      0.56145,
+      0.35775
+    ],
+    "Phase3_Landing_Mk_RThigh_2": [
+      0.56542,
+      0.36612
+    ],
+    "Phase3_Landing_Mk_RThigh_3": [
+      0.56696,
+      0.35108
+    ],
+    "Phase3_Landing_Mk_RThigh_4": [
+      0.5705,
+      0.35876
+    ],
+    "Phase3_Landing_LThigh_Shell": [
+      0.58841,
+      0.37712
+    ],
+    "Phase3_Landing_Mk_LThigh_1": [
+      0.58378,
+      0.37644
+    ],
+    "Phase3_Landing_Mk_LThigh_2": [
+      0.58774,
+      0.3848
+    ],
+    "Phase3_Landing_Mk_LThigh_3": [
+      0.58986,
+      0.37025
+    ],
+    "Phase3_Landing_Mk_LThigh_4": [
+      0.59366,
+      0.37816
+    ],
+    "Phase3_Landing_RShank_Shell": [
+      0.57526,
+      0.31457
+    ],
+    "Phase3_Landing_Mk_RShank_1": [
+      0.57411,
+      0.32051
+    ],
+    "Phase3_Landing_Mk_RShank_2": [
+      0.57841,
+      0.31525
+    ],
+    "Phase3_Landing_Mk_RShank_3": [
+      0.57101,
+      0.31314
+    ],
+    "Phase3_Landing_Mk_RShank_4": [
+      0.57494,
+      0.3081
+    ],
+    "Phase3_Landing_LShank_Shell": [
+      0.59969,
+      0.33427
+    ],
+    "Phase3_Landing_Mk_LShank_1": [
+      0.5995,
+      0.34112
+    ],
+    "Phase3_Landing_Mk_LShank_2": [
+      0.6038,
+      0.3359
+    ],
+    "Phase3_Landing_Mk_LShank_3": [
+      0.59654,
+      0.33363
+    ],
+    "Phase3_Landing_Mk_LShank_4": [
+      0.60069,
+      0.32881
+    ],
+    "Phase3_Landing_MkMed_RKNE_M": [
+      0.58964,
+      0.34162
+    ],
+    "Phase3_Landing_MkMed_LKNE_M": [
+      0.60329,
+      0.35304
+    ],
+    "Phase3_Landing_MkMed_RANK_M": [
+      0.56928,
+      0.29409
+    ],
+    "Phase3_Landing_MkMed_LANK_M": [
+      0.58672,
+      0.3072
+    ],
+    "Phase3_Landing_MkMed_RMT1_M": [
+      0.58113,
+      0.27484
+    ],
+    "Phase3_Landing_MkMed_LMT1_M": [
+      0.59781,
+      0.28731
+    ]
+  }
+}

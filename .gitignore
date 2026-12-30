@@ -1,0 +1,30 @@
+# Build caches, virtual environment & Blender backups
+.build/
+02_Code/.venv/
+02_Code/outputs/
+__pycache__/
+*.py[cod]
+*.blend1
+*.blend2
+
+# macOS & Office temporary files
+.DS_Store
+~$*
+
+# Local-only archives, reference PDFs, raw PPTX photos & unpublished manuscript full-text drafts
+# (kept intact locally; excluded from the public open-data/code GitHub release)
+.licenses/
+04_Figures_Source/Figure_1_to_3_Schematics.pptx
+04_Figures_Source/Figure_2_Experimental_Setup_Raw.png
+03_Manuscript/content/
+03_Manuscript/templates/
+03_Manuscript/tools/
+03_Manuscript/*.tex
+03_Manuscript/references.bib
+03_Manuscript/.latexmkrc
+05_Output/PDF/
+05_Output/Word/
+05_Output/Review/
+05_Output/LaTeX_Source/
+06_References/
+99_Archive/

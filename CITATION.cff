@@ -1,0 +1,33 @@
+cff-version: 1.2.0
+message: "If you use this dataset, analysis code, or 3D biomechanics laboratory scene, please cite the accompanying study."
+title: "Data, Python Code, and 3D Laboratory Scene for: Sex Differences in Knee Biomechanics and Performance across Footstrike Patterns and Landing Strategies during Stop-Jump Tasks"
+type: dataset
+authors:
+  - family-names: Huang
+    given-names: Tianchen
+    affiliation: "Civil Aviation Flight University of China; The University of Tokyo"
+  - family-names: Mao
+    given-names: Lizhi
+    affiliation: "Wenzhou University"
+  - family-names: Wu
+    given-names: Rongmei
+    affiliation: "Ningbo University"
+  - family-names: Ruan
+    given-names: Mianfang
+    affiliation: "Wenzhou University"
+  - family-names: Takeshita
+    given-names: Daisuke
+    affiliation: "The University of Tokyo"
+repository-code: "https://github.com/0TCUT/stop-jump-sex-differences-biomechanics"
+license:
+  - MIT
+  - CC-BY-4.0
+keywords:
+  - biomechanics
+  - stop-jump
+  - anterior cruciate ligament
+  - sex differences
+  - footstrike pattern
+  - landing strategy
+  - motion capture
+  - Blender
